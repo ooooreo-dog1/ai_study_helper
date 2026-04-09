@@ -1,0 +1,6 @@
+streamlit
+openai
+baidu-aip
+pandas
+plotly
+chardet
